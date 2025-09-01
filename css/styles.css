@@ -1,0 +1,73 @@
+a.dpc-upload img,
+.header_image_container img {
+	height: auto;
+	width: auto;
+	max-height: 100px;
+	max-width: 100px;
+}
+.two_cols {
+	display: flex;
+}
+.form_container h3 {
+    color: #202020!important;
+}
+.field_head {
+    font-weight: 500;
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+.form_container label {
+    font-weight: 400;
+}
+.form_container .btn.btn-primary {
+    margin-top: 15px;
+}
+.field_help {
+    font-size: 14px;
+    margin-bottom: 10px;
+    margin-bottom: 21px;
+}
+.print-link-product-cat {
+	display:flex;
+	justify-content: center;
+}
+.two_cols {
+	display:flex;
+	justify-content:center;
+	gap:10%;
+}
+@media only screen and (max-width: 640px){
+	.two_cols {
+		flex-direction:column;
+		justify-content:unset;
+		align-items:center;
+		gap:40px;
+	}
+}
+
+.print-link-product-cat > a.btn.btn-primary {
+	color: var(--ast-global-color-2);
+    background-color: var(--ast-global-color-0);
+    padding-top: 14px;
+    padding-right: 24px;
+    padding-bottom: 14px;
+    padding-left: 24px;
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 1em;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-decoration: none;
+}
+.print-link-product-cat > a.btn.btn-primary:hover {
+	color: var(--ast-global-color-5);
+    background-color: var(--ast-global-color-2);
+}
+.validation_msg {
+    font-size: 12px;
+    color: red;
+    margin-top: 5px;
+}
+.woocommerce .woocommerce-result-count, .woocommerce-page .woocommerce-result-count {
+    float: unset!important;
+}
